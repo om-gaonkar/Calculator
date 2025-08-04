@@ -1,0 +1,81 @@
+:root {
+  --background: #101114;
+  --primary-color: #1c1d20;
+  --secondary-color: #4a4d57;
+  --accent-color: #00ffc4;
+  --text-color: #f9f9f9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  /* background-color: var(--secondary-color); */
+}
+
+.container {
+  max-width: auto;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--secondary-color);
+}
+
+.main {
+  max-width: 400px;
+  background-color: var(--background);
+  border-radius: 15px;
+  overflow: hidden;
+}
+#displayOutput {
+  width: 100%;
+  font-size: 5rem;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: left;
+  border: none;
+  background-color: #1c1d20;
+  color: white;
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 20px;
+  align-self: center; /* Centers vertically */
+  justify-self: center; /* Centers horizontally */
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 2rem;
+  /* margin: 2px; */
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: black;
+}
+
+button:active {
+  background-color: rgba(0, 0, 0, 0.337);
+}
+.operatorBtn {
+  background-color: orange;
+  color: black;
+}
+.operatorBtn:hover {
+  background-color: rgba(255, 166, 0, 0.527);
+  color: white;
+}
+
+.operatorBtn:active {
+  background-color: rgba(255, 166, 0, 0.786);
+}
